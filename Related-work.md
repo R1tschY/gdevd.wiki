@@ -1,4 +1,4 @@
-### G203 Lightsync
+### G203 LIGHTSYNC
 * https://github.com/smasty/g203-led
 * https://github.com/Juby210/G203-control
 * https://github.com/burntfalafel/Logitech-G203-RGB
